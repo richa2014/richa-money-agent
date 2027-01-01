@@ -13,7 +13,7 @@
     "lint": "../dashboard/node_modules/.bin/eslint src"
   },
   "dependencies": {
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.18",
     "yaml": "^2.9.1"
   }
 }
